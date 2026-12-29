@@ -268,3 +268,12 @@ tbody{border-top:3px solid var(--blue)}
 .float button{width:36px;height:40px;border:0;background:none;color:var(--sub);font-size:22px;line-height:1}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.float{transition:none}}
+.vs{width:100%;border-collapse:collapse;max-width:760px}
+.vs th,.vs td{padding:14px 10px;border-bottom:1px solid #dfe3ee;text-align:left;vertical-align:top}
+.vs thead th{border-bottom:2px solid #1f45d3;font-weight:700}
+.vs tbody th{font-weight:500}
+.vs td{width:22%;font-weight:700;color:#1f45d3}
+.vs td.no{color:#6b7280;font-weight:400}
+.other{background:#eef2ff;padding:14px 18px;border-radius:6px}
+@media(max-width:560px){.vs th,.vs td{padding:12px 6px;font-size:.94rem}.vs td{width:24%}}
+@media(max-width:900px){table.vs{display:table}.vs thead{display:table-header-group;position:static}.vs tbody{display:table-row-group}.vs tr{display:table-row}.vs thead th,.vs tbody th,.vs tbody td{display:table-cell;width:auto}.vs tbody td{width:23%}.vs td::before{content:none}}
