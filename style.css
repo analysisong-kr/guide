@@ -277,3 +277,12 @@ tbody{border-top:3px solid var(--blue)}
 .other{background:#eef2ff;padding:14px 18px;border-radius:6px}
 @media(max-width:560px){.vs th,.vs td{padding:12px 6px;font-size:.94rem}.vs td{width:24%}}
 @media(max-width:900px){table.vs{display:table}.vs thead{display:table-header-group;position:static}.vs tbody{display:table-row-group}.vs tr{display:table-row}.vs thead th,.vs tbody th,.vs tbody td{display:table-cell;width:auto}.vs tbody td{width:23%}.vs td::before{content:none}}
+
+/* 학과별 표: 휴대폰에서도 표 모양을 지킨다 */
+.dept th[scope=row]{width:36%}
+.dept td strong{font-size:18px;color:var(--blue)}
+@media(max-width:760px){
+table.dept{display:table;font-size:15px}.dept thead{display:table-header-group;position:static;clip-path:none;width:auto;height:auto;overflow:visible}.dept tbody{display:table-row-group}.dept tr{display:table-row;padding:0;border:0}
+.dept thead th,.dept tbody th,.dept tbody td{display:table-cell;width:auto;padding:11px 5px;border-bottom:1px solid var(--line);vertical-align:top}
+.dept thead th{font-size:13px;line-height:1.35}.dept tbody th[scope=row]{width:35%;padding-left:0;font-size:15.5px}.dept th[scope=row] span{display:block}.dept td::before{content:none}.dept td p{margin:0;white-space:nowrap}.dept td strong{font-size:16px}.dept td .small{font-size:12.5px;line-height:1.35;display:block;white-space:normal}
+}
